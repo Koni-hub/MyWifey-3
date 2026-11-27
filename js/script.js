@@ -56,42 +56,146 @@ const CONFIG = {
      Point these at your newest files (or add third1, third2…). */
   thirdPhotos: [
     { file: "third1", caption: "My favorite person in the world 💗" },
-    { file: "third2", caption: "Peace sign sabay sa call — kitang-kita ang ngiti natin ✌️💗" },
-    { file: "third3", caption: "Tricycle ride sa dilim, kasama pa rin kita 🛺🌙" },
-    { file: "third4", caption: "Kahit nakakatakot ang daan, ikaw ang kasama ko 🛺💗" },
-    { file: "third5", caption: "Yanna sa tricycle — ganda pa rin kahit madilim 🍓😄" },
-    { file: "third6", caption: "Answer the phone! Kahit sa Roblox, tinatawagan kita 📞🍓" },
-    { file: "third7", caption: "Nag-explore sa madilim na bahay, ikaw ang ilaw ko 🕯️🍓" },
-    { file: "third8", caption: "Holding hands with yanna — hawak kamay sa pink world ✨" },
-    { file: "third9", caption: "Blossom world with my love, ayaw ko pang mag-lobby 🌸🐼" },
-    { file: "third10", caption: "Start ng obby, pero ikaw pa rin ang finish line 🏁💗" },
-    { file: "third11", caption: "Beach Hangout date — kotse at ikaw, kumpleto na 🌊🚗" },
-    { file: "third12", caption: "Dalawang kotse, isang puso — road trip sa beach 🚙🌅" },
-    { file: "third13", caption: "Sa ilalim ng pulang payong, ikaw pa rin ang saya 🌂💗" },
+    {
+      file: "third2",
+      caption: "Peace sign sabay sa call — kitang-kita ang ngiti natin ✌️💗",
+    },
+    {
+      file: "third3",
+      caption: "Tricycle ride sa dilim, kasama pa rin kita 🛺🌙",
+    },
+    {
+      file: "third4",
+      caption: "Kahit nakakatakot ang daan, ikaw ang kasama ko 🛺💗",
+    },
+    {
+      file: "third5",
+      caption: "Yanna sa tricycle — ganda pa rin kahit madilim 🍓😄",
+    },
+    {
+      file: "third6",
+      caption: "Answer the phone! Kahit sa Roblox, tinatawagan kita 📞🍓",
+    },
+    {
+      file: "third7",
+      caption: "Nag-explore sa madilim na bahay, ikaw ang ilaw ko 🕯️🍓",
+    },
+    {
+      file: "third8",
+      caption: "Holding hands with yanna — hawak kamay sa pink world ✨",
+    },
+    {
+      file: "third9",
+      caption: "Blossom world with my love, ayaw ko pang mag-lobby 🌸🐼",
+    },
+    {
+      file: "third10",
+      caption: "Start ng obby, pero ikaw pa rin ang finish line 🏁💗",
+    },
+    {
+      file: "third11",
+      caption: "Beach Hangout date — kotse at ikaw, kumpleto na 🌊🚗",
+    },
+    {
+      file: "third12",
+      caption: "Dalawang kotse, isang puso — road trip sa beach 🚙🌅",
+    },
+    {
+      file: "third13",
+      caption: "Sa ilalim ng pulang payong, ikaw pa rin ang saya 🌂💗",
+    },
     { file: "third14", caption: "Sit muna tayo, sabay sa hanging dagat 🪑🌊" },
-    { file: "third15", caption: "Golden hour sa beach, golden ka pa rin sa'kin 🌇💛" },
-    { file: "third16", caption: "Star-gazing sa boardwalk, tayo lang dalawa 🌌💫" },
-    { file: "third17", caption: "Blue sky, blue sea, pero ikaw ang kulay ng araw ko 💙" },
-    { file: "third18", caption: "Likod mo lang, pero alam ko nang ikaw iyon 🌴💗" },
+    {
+      file: "third15",
+      caption: "Golden hour sa beach, golden ka pa rin sa'kin 🌇💛",
+    },
+    {
+      file: "third16",
+      caption: "Star-gazing sa boardwalk, tayo lang dalawa 🌌💫",
+    },
+    {
+      file: "third17",
+      caption: "Blue sky, blue sea, pero ikaw ang kulay ng araw ko 💙",
+    },
+    {
+      file: "third18",
+      caption: "Likod mo lang, pero alam ko nang ikaw iyon 🌴💗",
+    },
     { file: "third19", caption: "Two halves, one heart — same pa rin tayo 🤍" },
-    { file: "third20", caption: "Whole call, puro ikaw ang nasa screen ko 🖥️💗" },
-    { file: "third21", caption: "Japanese dinner date sa Roblox, sakura ang backdrop 🍜🌸" },
-    { file: "third22", caption: "Fine dining with my fine girl — sakura date 🌸🥢" },
-    { file: "third23", caption: "Heart Arch — strike a pose! Puso pa rin ang pose natin 💗" },
-    { file: "third24", caption: "Swing sa ilalim ng sakura, tahimik pero masaya 🌸🌙" },
-    { file: "third25", caption: "Buwan at sakura, ikaw ang sentro ng gabi 🌕💗" },
-    { file: "third26", caption: "Gazebo na pinaligiran ng ilaw, para tayong nasa fairy tale ✨🏮" },
-    { file: "third27", caption: "Naka-frame na tayo — paborito kong litrato 📸💗" },
-    { file: "third28", caption: "Golden field, cherry blossoms, at ikaw — perfect scene 🌾🌸" },
-    { file: "third29", caption: "Nagliliwanag ang damo, pero ikaw pa rin ang pinakamaliwanag ✨" },
-    { file: "third30", caption: "Close-up sa ilalim ng sakura, ang ganda mo pa rin 🌸😍" },
-    { file: "third31", caption: "Stargaze tayo, pero sa'yo pa rin nakatingin ang mata ko 🌌💗" },
-    { file: "third32", caption: "Lotus pond swim, sabay lumulutang sa saya 🪷🌊" },
-    { file: "third33", caption: "Heart-shaped sakura tunnel — para sa'yo itong daan 🌸💗" },
-    { file: "third34", caption: "Pose naman diyan! Boardwalk date with my girl 🎉🌸" },
-    { file: "third35", caption: "Buwan sa harap, ikaw sa tabi — kumpleto ang gabi 🌕💗" },
-    { file: "third36", caption: "Kahit tahimik lang, ramdam ko ang yakap mo 🌙" },
-    { file: "third37", caption: "Follow the trail — kahit sa horror game, ikaw ang kasama ko 🔦🌲" },
+    {
+      file: "third20",
+      caption: "Whole call, puro ikaw ang nasa screen ko 🖥️💗",
+    },
+    {
+      file: "third21",
+      caption: "Japanese dinner date sa Roblox, sakura ang backdrop 🍜🌸",
+    },
+    {
+      file: "third22",
+      caption: "Fine dining with my fine girl — sakura date 🌸🥢",
+    },
+    {
+      file: "third23",
+      caption: "Heart Arch — strike a pose! Puso pa rin ang pose natin 💗",
+    },
+    {
+      file: "third24",
+      caption: "Swing sa ilalim ng sakura, tahimik pero masaya 🌸🌙",
+    },
+    {
+      file: "third25",
+      caption: "Buwan at sakura, ikaw ang sentro ng gabi 🌕💗",
+    },
+    {
+      file: "third26",
+      caption:
+        "Gazebo na pinaligiran ng ilaw, para tayong nasa fairy tale ✨🏮",
+    },
+    {
+      file: "third27",
+      caption: "Naka-frame na tayo — paborito kong litrato 📸💗",
+    },
+    {
+      file: "third28",
+      caption: "Golden field, cherry blossoms, at ikaw — perfect scene 🌾🌸",
+    },
+    {
+      file: "third29",
+      caption: "Nagliliwanag ang damo, pero ikaw pa rin ang pinakamaliwanag ✨",
+    },
+    {
+      file: "third30",
+      caption: "Close-up sa ilalim ng sakura, ang ganda mo pa rin 🌸😍",
+    },
+    {
+      file: "third31",
+      caption: "Stargaze tayo, pero sa'yo pa rin nakatingin ang mata ko 🌌💗",
+    },
+    {
+      file: "third32",
+      caption: "Lotus pond swim, sabay lumulutang sa saya 🪷🌊",
+    },
+    {
+      file: "third33",
+      caption: "Heart-shaped sakura tunnel — para sa'yo itong daan 🌸💗",
+    },
+    {
+      file: "third34",
+      caption: "Pose naman diyan! Boardwalk date with my girl 🎉🌸",
+    },
+    {
+      file: "third35",
+      caption: "Buwan sa harap, ikaw sa tabi — kumpleto ang gabi 🌕💗",
+    },
+    {
+      file: "third36",
+      caption: "Kahit tahimik lang, ramdam ko ang yakap mo 🌙",
+    },
+    {
+      file: "third37",
+      caption:
+        "Follow the trail — kahit sa horror game, ikaw ang kasama ko 🔦🌲",
+    },
   ],
 
   /* ⭐ YOUR SONG — drop your own file at "assets/music.mp3".
@@ -416,7 +520,7 @@ CONFIG.photos.forEach((p, idx) => {
 
 /* ---- Featured polaroid ---- */
 const featuredImg = $(".poster__frame img");
-if (featuredImg) withFallbacks(featuredImg, "second7");
+if (featuredImg) withFallbacks(featuredImg, "third19");
 
 /* ============================================================
    6. ARCHIVE ARROWS
