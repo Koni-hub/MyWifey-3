@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Golden Hour — Happy 3rd Monthsary, Wifey</title>
+    <meta
+      name="description"
+      content="A golden-hour scrapbook for my wifey on our 3rd monthsary — three months of us, and still choosing you."
+    />
+    <meta name="theme-color" content="#0c1020" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232c1a33'/%3E%3Ccircle cx='50' cy='52' r='24' fill='%23f2b96b'/%3E%3Ctext x='50' y='72' font-size='46' text-anchor='middle' fill='%232c1a33'%3E%E2%99%A5%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ambient layers -->
+    <canvas id="dust" class="dust" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="light-leak" aria-hidden="true"></div>
+    <div class="sun-flare" id="cursorGlow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="progressBar"></span>
+    </div>
+
+    <!-- ============ INTRO ENVELOPE ============ -->
+    <section class="intro" id="intro">
+      <div class="intro__inner">
+        <div
+          class="envelope"
+          id="filmReel"
+          role="button"
+          tabindex="0"
+          aria-label="Open the letter"
+        >
+          <div class="envelope__letter">
+            <span class="envelope__script">for my wifey</span>
+            <b>Three Months</b>
+            <span class="envelope__rule"></span>
+            <small>K &nbsp;♥&nbsp; Y</small>
+          </div>
+          <div class="envelope__front" aria-hidden="true"></div>
+          <div class="envelope__flap" aria-hidden="true"></div>
+          <div class="envelope__seal" aria-hidden="true">♥</div>
+        </div>
+        <p class="intro__hint">May sulat ako para sa'yo…</p>
+        <button class="btn btn--sun intro__btn" id="openBtn" type="button">
+          <span>Open it, Wifey Ko</span>
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            aria-hidden="true"
+          >
+            <path
+              d="M5 12h14M13 6l6 6-6 6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+      <span class="intro__credit">KONI &amp; YANA · CHAPTER 03</span>
+      <span class="intro__date">05 DECEMBER 2026</span>
+    </section>
+
+    <!-- ============ TOP BAR ============ -->
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Koni and Yana — back to top">
+        <span class="brand__mono" aria-hidden="true">K<i>♥</i>Y</span>
+        <span class="brand__text">
+          <strong>Koni &amp; Yana</strong>
+          <small>Golden Hour · 3rd</small>
+        </span>
+      </a>
+
+      <button
+        class="cassette"
+        id="musicBtn"
+        type="button"
+        aria-label="Play our song"
+        aria-pressed="false"
+      >
+        <span class="cassette__reel" aria-hidden="true"><i></i><i></i></span>
+        <span class="cassette__meta">
+          <span class="cassette__title" id="musicTitle">golden hour</span>
+          <span class="cassette__artist" id="musicArtist">JVKE</span>
+        </span>
+        <span class="cassette__bars" aria-hidden="true"
+          ><i></i><i></i><i></i><i></i
+        ></span>
+      </button>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <div class="hero__sun" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <svg
+          class="hero__hills"
+          viewBox="0 0 1440 300"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            class="hill hill--far"
+            d="M0,150 C120,120 220,178 340,168 C470,158 560,96 700,104 C840,112 940,182 1080,176 C1220,170 1330,124 1440,138 L1440,300 L0,300 Z"
+          />
+          <path
+            class="hill hill--near"
+            d="M0,214 C150,182 280,246 440,226 C600,206 700,150 860,164 C1020,178 1140,244 1290,234 C1360,230 1400,214 1440,206 L1440,300 L0,300 Z"
+          />
+        </svg>
+
+        <figure class="float-card float-card--1" aria-hidden="true">
+          <img src="assets/second10.png" alt="" />
+          <figcaption>us, always</figcaption>
+        </figure>
+        <figure class="float-card float-card--2" aria-hidden="true">
+          <img src="assets/second18.jpg" alt="" />
+          <figcaption>that day</figcaption>
+        </figure>
+        <figure class="float-card float-card--3" aria-hidden="true">
+          <img src="assets/second4.png" alt="" />
+          <figcaption>my girl</figcaption>
+        </figure>
+        <figure class="float-card float-card--4" aria-hidden="true">
+          <img src="assets/second20.jpg" alt="" />
+          <figcaption>that golden light</figcaption>
+        </figure>
+
+        <p class="eyebrow eyebrow--center eyebrow--light reveal">
+          05 September 2026 — 05 December 2026
+        </p>
+        <h1 class="hero__title reveal">
+          <span class="hero__over">Celebrating</span>
+          <span class="hero__big">Three</span>
+          <span class="hero__script">months of us,</span>
+          <span class="hero__italic">and still <em>choosing you</em></span>
+        </h1>
+        <p class="hero__lede reveal">
+          Three months down, a whole lifetime to go. Thank you for the ordinary
+          mornings, the quiet calls, and every little way you make the light
+          feel warmer.
+        </p>
+        <div
+          class="hero__meta reveal"
+          aria-label="Chapter three, Koni and Yana, in our golden hour"
+        >
+          <span>Chapter 03</span>
+          <span>Koni &amp; Yana</span>
+          <span>In our golden hour</span>
+        </div>
+        <a
+          class="scroll-hint"
+          href="#numbers"
+          aria-label="Scroll to the next section"
+        >
+          <span class="scroll-hint__line"></span>
+          <span>scroll</span>
+        </a>
+      </section>
+
+      <!-- ============ NUMBERS ============ -->
+      <section class="section numbers" id="numbers">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center">The time between</p>
+          <h2 class="display">Every second, <em>kept.</em></h2>
+        </div>
+
+        <div class="numbers__grid reveal">
+          <div class="stat">
+            <span class="stat__num" data-unit="days">0</span>
+            <span class="stat__label">days</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="hours">0</span>
+            <span class="stat__label">hours</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="minutes">0</span>
+            <span class="stat__label">minutes</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="seconds">0</span>
+            <span class="stat__label">seconds</span>
+          </div>
+        </div>
+
+        <p class="numbers__since reveal">since 5 September 2026 · 11:34 PM</p>
+      </section>
+
+      <!-- ============ FEATURED PHOTO ============ -->
+      <section class="section feature" id="memories">
+        <div class="feature__grid">
+          <div class="feature__copy reveal">
+            <p class="eyebrow">Our favorite frame</p>
+            <h2 class="display">Three months,<br /><em>one same heart.</em></h2>
+            <p class="feature__text">
+              If our first month was the kilig and the second was the choosing,
+              this third one is the settling in — the warm, easy kind of love
+              that feels like golden hour on a Sunday afternoon.
+            </p>
+            <p class="feature__note">— the frame I keep coming back to</p>
+          </div>
+
+          <figure class="poster tilt reveal">
+            <span
+              class="poster__tape poster__tape--l"
+              aria-hidden="true"
+            ></span>
+            <span
+              class="poster__tape poster__tape--r"
+              aria-hidden="true"
+            ></span>
+            <div class="poster__frame">
+              <img
+                src="assets/third19.png"
+                data-fallbacks="assets/third19.png,assets/third19.jpeg,assets/third19.jpg"
+                alt="Our photo together"
+              />
+              <div class="poster__ph">
+                <span>♥</span><small>Add assets/third19.png</small>
+              </div>
+            </div>
+            <figcaption>month three · just us</figcaption>
+            <span class="poster__doodle" aria-hidden="true">♡</span>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ MONTH THREE WALL ============ -->
+      <section class="section gallery" id="third">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center">New memories</p>
+          <h2 class="display">Month three, <em>in golden light.</em></h2>
+          <p class="section__sub">little frames from the days that glowed</p>
+        </div>
+
+        <div class="polaroid-wall" id="thirdWall">
+          <!-- built from CONFIG.thirdPhotos in js/script.js -->
+        </div>
+      </section>
+
+      <!-- ============ ARCHIVE ============ -->
+      <section class="section archive" id="archive">
+        <div class="section__head section__head--row reveal">
+          <div>
+            <p class="eyebrow">The archive</p>
+            <h2 class="display">Every frame <em>we've kept.</em></h2>
+            <p class="section__sub">drag or scroll sideways</p>
+          </div>
+          <div class="arrows">
+            <button
+              class="arrow"
+              id="archivePrev"
+              type="button"
+              aria-label="Previous photos"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path
+                  d="M15 6l-6 6 6 6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button
+              class="arrow"
+              id="archiveNext"
+              type="button"
+              aria-label="Next photos"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path
+                  d="M9 6l6 6-6 6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="filmstrip" id="galleryGrid">
+          <!-- built from CONFIG.photos in js/script.js -->
+        </div>
+      </section>
+
+      <!-- ============ REASONS ============ -->
+      <section class="section reasons-section" id="reasons">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center">Still my favorite</p>
+          <h2 class="display">Why you, <em>always.</em></h2>
+          <p class="section__sub">
+            three months in, and the list keeps growing
+          </p>
+        </div>
+
+        <div class="reasons">
+          <article class="reason reveal">
+            <span class="reason__num">01</span>
+            <div>
+              <h3>Your patience</h3>
+              <p>
+                You stayed through my busy days, my tired days, and my quiet
+                ones too.
+              </p>
+            </div>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__num">02</span>
+            <div>
+              <h3>Our quiet calls</h3>
+              <p>
+                Even the silent ones feel like home — just you there, and that's
+                enough.
+              </p>
+            </div>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__num">03</span>
+            <div>
+              <h3>Your updates</h3>
+              <p>Every “im home na” still makes my whole day feel lighter.</p>
+            </div>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__num">04</span>
+            <div>
+              <h3>Your honesty</h3>
+              <p>
+                Even during the hardest conversations — because you choose to
+                stay and fight for us.
+              </p>
+            </div>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__num">05</span>
+            <div>
+              <h3>Your laugh</h3>
+              <p>
+                The one you do when you're trying not to laugh. I'd replay it
+                forever if I could.
+              </p>
+            </div>
+          </article>
+          <article class="reason reveal">
+            <span class="reason__num">06</span>
+            <div>
+              <h3>Just you</h3>
+              <p>
+                Three months later, still my favorite person. No contest, no
+                hesitation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ LETTERS ============ -->
+      <section class="section letters" id="letter">
+        <div class="section__head reveal">
+          <p class="eyebrow eyebrow--center">A letter for you</p>
+          <h2 class="display">Read it <em>slowly</em>, okay?</h2>
+        </div>
+
+        <!-- Letter 1 -->
+        <article class="letter reveal">
+          <span class="letter__tape" aria-hidden="true"></span>
+          <div class="letter__top">
+            <p class="letter__date">Happy 3rd Monthsary</p>
+            <div class="letter__seal" aria-hidden="true">K<span>♥</span>Y</div>
+          </div>
+          <p class="letter__greeting">Wifey ko! 💗</p>
+          <p>
+            Happy 3rd monthsary sa atin. Tatlong buwan na mula noong
+            <b>September 5, 11:34 PM</b> — at kung dati kinakabahan ako sa bawat
+            bagong buwan, ngayon mas kampante na ako, kasi kasama kita.
+          </p>
+          <p>
+            Sa third month natin, napansin ko na mas naging <i>tahimik</i> at
+            <i>payapa</i> ang pagmamahal natin. Hindi na kailangang may malaking
+            ganap para maging espesyal ang araw — sapat na ang
+            <i>“goodmorning mylove”</i>, ang <i>“kumain ka na ba”</i>, at ang
+            alam kong nandiyan ka sa dulo ng araw ko.
+          </p>
+          <p>
+            Salamat kasi pinipili mo pa rin akong kausapin sa mga araw na pagod
+            ako, at pinapakitaan mo ako ng pasensya sa mga araw na hindi ako
+            madaling intindihin. Hindi ko man laging nasasabi, nakikita ko lahat
+            ng iyon. Mahal na mahal kita — ngayon, sa susunod na buwan, at sa
+            lahat ng susunod pa. ✨
+          </p>
+          <p class="letter__signoff">
+            I love you!<br /><span class="letter__signature">— Hubby 🥰</span>
+          </p>
+        </article>
+
+        <!-- Letter 2 (deeper) -->
+        <div class="letter__more reveal">
+          <button
+            class="btn btn--ghost"
+            id="deepLetterBtn"
+            type="button"
+            aria-expanded="false"
+            aria-controls="deepLetter"
+          >
+            <span class="letter__more-label">Read the deeper one</span>
+            <svg
+              class="letter__more-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path
+                d="M6 9l6 6 6-6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <article class="letter letter--deep" id="deepLetter" hidden>
+          <span class="letter__tape" aria-hidden="true"></span>
+          <div class="letter__top">
+            <p class="letter__date">
+              Tatlong buwan, at isang buong puso pa rin
+            </p>
+            <div class="letter__seal" aria-hidden="true">03</div>
+          </div>
+          <p class="letter__greeting">Wifey ko,</p>
+
+          <p>
+            Kung ang unang buwan ay kilig, at ang pangalawa ay pagpili, ang
+            pangatlong buwan na ito ay tungkol sa <b>pagiging tahanan</b> — yung
+            tipong hindi na kailangang magpanggap, hindi na kailangang
+            mag-ingat, kasi alam nating pareho na nandiyan ang isa't isa.
+          </p>
+          <p>
+            Simula noong <b>September 5, 11:34 PM</b>, dumaan tayo sa lahat ng
+            klase ng gabi. May mga gabing puro tawa, may mga gabing puro
+            <i>“sorry”</i>, may mga gabing nauubos ang battery kakatawag, at may
+            mga gabing tahimik lang tayo — pero <b>pareho pa ring nandiyan</b>.
+            Doon ko naintindihan na hindi pala yung malalaking moment ang
+            bumubuo ng relasyon. Yung maliliit na pagpiling manatili ang tunay
+            na bumubuo.
+          </p>
+          <p>
+            Naaalala mo pa ba noong ginawa ko yung unang website? Maliit lang
+            iyon — isang lugar sa internet kung saan nakasulat lahat ng hindi ko
+            kayang sabihin nang tama sa chat. Ngayong third monthsary, ginawa ko
+            ulit, pero iba naman ang tema: kung dati gabi at bituin, ngayon
+            <b>golden hour</b> — para maging mainit, para maging malapit, para
+            maging ikaw.
+          </p>
+          <p>
+            Hindi naman tayo perpekto. May mga oras pa rin na nagkakaintindihan
+            tayo nang mali, na nagiging mabigat ang tono, na napapagod tayo.
+            Pero ang pinaka-gusto ko sa'tin:
+            <b>hindi tayo natutulog nang galit</b>. Palagi tayong bumabalik.
+            Palagi tayong nag-uusap. Palagi tayong may nag-oo kahit mahirap. At
+            sa akin, iyon na ang pinakamalakas na senyales na totoo ito.
+          </p>
+          <p>
+            Sa bawat <i>“call ka pag gising mo”</i>, sa bawat
+            <i>“take ur time”</i>, sa bawat <i>“ingat ka palagi”</i> — nandiyan
+            ka. Hindi lang sa masasayang araw, kundi lalo na sa mga araw na
+            kailangan ko. Salamat sa pag-unawa tuwing nakatutok ako sa school at
+            sa thesis, at sa paniniwalang mayroon ka sa akin kahit hindi pa ako
+            naniniwala sa sarili ko.
+          </p>
+          <p>
+            At kahit magkalayo tayo, kahit gaano pa katagal bago tayo magkita —
+            alam mo ba? Masaya na ako. Kasi ang mahalaga sa akin ay ang
+            <b>ikaw</b>, hindi ang distansya. Yung simpleng alam kong nandiyan
+            ka, sapat na.
+          </p>
+          <p class="letter__quote">
+            “Tatlong buwan pa lang, pero hindi ko na maiisip ang araw na wala
+            ka. Kaya heto — pangatlong buwan, parehong intensyon: pipiliin pa
+            rin kita, at uunahin pa rin kita — sa bawat golden hour.”
+          </p>
+          <p>
+            Kaya sa third monthsary natin, ito ang pinaka-tapat kong sasabihin:
+            <b>hindi kita iiwan.</b> Hindi yun dahil obligado ako, kundi dahil
+            pinili kita noong September 5, 11:34 PM — at pinipili pa rin kita
+            ngayong December 5, at sa lahat ng susunod na buwan.
+          </p>
+          <p>
+            Wifey ko, you can always open up to me — kapag pagod ka, may mga
+            hinanakit kang kinikimkim, o kailangan mo lang ng kausap. Lagi mong
+            sinasabi na “people come and go,” pero gusto kong malaman mong
+            nandito lang ako para sa'yo kahit anong mangyari. Kapag hindi mo
+            alam kung ano ang gagawin, sasamahan kita at pakikinggan. I can be
+            your shoulder to cry on, your best friend, your partner in crime,
+            your psychiatrist, and your biggest cheerleader — all the time.
+            Hindi mo kailangang harapin ang lahat nang mag-isa.
+          </p>
+          <p>
+            Salamat sa tatlong buwan, Yana. Salamat sa pagmamahal na tahimik
+            pero totoo. Salamat sa bawat “iloveyouuuu” at “imissyou” na hindi mo
+            pinagod. At promise ko — gagawin ko mong proud na pinili mo ako. Sa
+            4th, sa 5th, sa 6th, at sa lahat ng darating pa. ✨
+          </p>
+          <p class="letter__signoff">
+            <span class="letter__signature">— Your Hubby, Koni 🥰</span>
+          </p>
+          <p class="letter__ps">
+            P.S. Laging eatwell at sleepwell, at lagi mong i-update ako — ako
+            ang bahala sa'yo. At kung may gabing pagod na pagod ka na, tandaan
+            mo:
+            <i>“nandito lang ako dadamayan ka”</i> — hindi lang ngayon, kundi
+            hanggang sa susunod na buwan, at sa mga susunod pa. 💗
+          </p>
+        </article>
+      </section>
+
+      <!-- ============ CLOSING ============ -->
+      <section class="closing" id="closing">
+        <div class="closing__sun" aria-hidden="true"></div>
+        <p class="eyebrow eyebrow--center eyebrow--light reveal">
+          Next chapter
+        </p>
+        <h2 class="display closing__title reveal">
+          See you on our <em>4th</em>…
+        </h2>
+        <p class="closing__note reveal">
+          and the 5th, and the 6th, and every golden hour after that.
+        </p>
+        <button
+          class="btn btn--sun closing__btn reveal"
+          id="heartBurstBtn"
+          type="button"
+        >
+          Send golden hearts
+        </button>
+        <p class="closing__sign reveal">— Koni <span>♥</span> Yana</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Made with love, just for you &nbsp;·&nbsp; Happy 3rd Monthsary</p>
+    </footer>
+
+    <!-- ============ FLOATING DOCK NAV ============ -->
+    <nav class="dock" id="nav" aria-label="Sections">
+      <a class="dock__link" href="#top" data-section="top">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
+          <path d="M3.5 10.5 12 3.5l8.5 7" />
+          <path d="M5.5 9.5V20.5h13V9.5" />
+        </svg>
+        <span>Home</span>
+      </a>
+      <a class="dock__link" href="#memories" data-section="memories">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
+          <rect x="3" y="4.5" width="18" height="15" rx="2" />
+          <path
+            d="M7.5 4.5v15M16.5 4.5v15M3 9h4.5M16.5 9H21M3 15h4.5M16.5 15H21"
+          />
+        </svg>
+        <span>Story</span>
+      </a>
+      <a class="dock__link" href="#third" data-section="third">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
+          <rect x="3" y="3" width="7.5" height="7.5" rx="1" />
+          <rect x="13.5" y="3" width="7.5" height="7.5" rx="1" />
+          <rect x="3" y="13.5" width="7.5" height="7.5" rx="1" />
+          <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1" />
+        </svg>
+        <span>Frames</span>
+      </a>
+      <a class="dock__link" href="#letter" data-section="letter">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          aria-hidden="true"
+        >
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3.5 7 8.5 6 8.5-6" />
+        </svg>
+        <span>Letter</span>
+      </a>
+    </nav>
+
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lightbox" id="lightbox" hidden>
+      <button
+        class="lightbox__close"
+        id="lightboxClose"
+        type="button"
+        aria-label="Close"
+      >
+        &times;
+      </button>
+      <button
+        class="lightbox__nav lightbox__nav--prev"
+        id="lightboxPrev"
+        type="button"
+        aria-label="Previous photo"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+          aria-hidden="true"
+        >
+          <path
+            d="M15 5l-7 7 7 7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+        <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+        <p class="lightbox__count" id="lightboxCount"></p>
+      </figure>
+      <button
+        class="lightbox__nav lightbox__nav--next"
+        id="lightboxNext"
+        type="button"
+        aria-label="Next photo"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+          aria-hidden="true"
+        >
+          <path
+            d="M9 5l7 7-7 7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Our song: replace assets/music.mp3, then set the title/artist in CONFIG.music (js/script.js) -->
+    <audio id="bgMusic" loop preload="auto" src="assets/music.mp3"></audio>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
