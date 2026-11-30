@@ -8,28 +8,47 @@ Double-click "index.html" — that's it!
 Note: keep the whole folder together (index.html, css, js, assets).
 The page needs them all in the same place.
 
-THE DESIGN — "golden hour" (same layout, cinematic light)
----------------------------------------------------------
-This keeps the exact same layout as the letter/scrapbook version —
-envelope intro, hero, counter, featured photo, polaroid wall, archive,
-reasons, letters, closing — but re-lit like JVKE's "golden hour":
+THE DESIGN — "golden hour", laid out like a magazine issue
+------------------------------------------------------------
+The layout is its own now (not the letter/scrapbook order of wifey 1
+and 2), and it is lit like JVKE's "golden hour":
 
-- A deep midnight page base (like the JVKE "golden hour" music video),
-  with warm amber/gold glows and cream text on top
-- A sunset gradient sky in the hero: deep plum at the top, then rose,
-  amber and gold
-- A big glowing sun sitting on the horizon behind the hero
+- A split cover: the title on the left, one big cover photo on the
+  right with two small prints tucked over its corner (below 600px the
+  cover shrinks to a little print at the bottom)
+- Then our favorite frame — the photo cut into a HEART (an SVG
+  clip-path, so it stays a heart at any size) — on a frosted panel
+  bleeding off the left edge, with the words beside it
+- Then the live counter on a full-width dusk band — deep plum, gold
+  numbers, no card — like the light after sunset
+- The month-three wall is a masonry collage (varying photo heights)
+  that fits as many 230px columns as the screen allows — 4 on a laptop,
+  3 on a tablet, 2 down to the smallest phone — and each caption flows
+  under its photo at its own length instead of being cut off
+- Chapter headings are left-aligned with a thin rule above them, and
+  the reasons are a single ruled list instead of a two-column grid
+- The archive is a contact sheet — six square frames per row (fewer on
+  smaller screens) instead of the sideways filmstrip
+- A page-wide "sun haze": honey, peach and rose light drifting behind
+  everything, with big soft bokeh blooms and a faint prism streak
+- Frosted-glass panels for the photos, letters and dock — thin light
+  edge, warm shadow, rounded corners (no paper, tape or film-strip cue)
+- Molten gradient type: italic words and the big hero "Three" are filled
+  with a copper-to-gold wash instead of a flat colour
+- A full sunset sky in the hero: deep plum at the top, then rose,
+  coral, amber and gold, with a big glowing sun on the horizon
 - Golden dust drifting upward, film grain and a warm light-leak layer
-- Floating polaroids tucked around the hero, all with washi tape
-- A sealed ENVELOPE on the intro — tap it (or the button) and the flap
-  opens before the page fades in
+- An intro with the same title-card layout as the other two (credit at
+  the top, one centered icon, a line, the button, date at the bottom) —
+  but the icon is a glowing, tappable SUN instead of an envelope or a
+  film reel: tap it (or the button) and the page fades in
 - A "cassette" music player in the top bar — reels spin while playing
 - Cinematic light-leak glare that follows your cursor across photos
 - A sun-glow that follows the cursor on desktop
 - Little extras: scroll progress line, blur-in reveals, hearts that burst
   when you tap "Send golden hearts"
 
-The song starts automatically after you open the envelope.
+The song starts automatically after you tap the sun.
 
 Our story so far
 ----------------
@@ -50,7 +69,7 @@ To swap or add photos, drop files named photo1.jpg, photo2.png, etc.
 into the "assets" folder and list them in CONFIG.photos in
 js/script.js. .jpg, .png and .jpeg all work.
 
-These make up the sideways archive ("Every frame we've kept").
+These make up the archive contact sheet ("Every frame we've kept").
 
 THE MONTH-THREE POLAROID WALL
 -----------------------------
@@ -94,20 +113,22 @@ song plays. If the file is missing, the player says "Add music.mp3"
 instead of silently failing.
 
 The song starts automatically after you press "Open it, Wifey Ko" on the
-envelope intro. If the browser blocks autoplay, tap the music button once.
+intro. If the browser blocks autoplay, tap the music button once.
 
-NAVIGATION (the bottom dock)
+NAVIGATION (the chapter bar)
 ----------------------------
-The floating dock at the bottom of the screen has four links:
+Instead of a floating pill, the page uses a full-width chapter bar
+pinned to the bottom edge, with four numbered chapters:
 
-    Home   -> the intro / hero
-    Story  -> the featured photo section
-    Frames -> the month-three polaroid wall
-    Letter -> the letters
+    01 Home   -> the intro / hero
+    02 Story  -> the featured photo section
+    03 Frames -> the month-three polaroid wall
+    04 Letter -> the letters
 
-- The active link is filled in terracotta and follows your scroll.
-- The dock hides while scrolling down and returns when you scroll up.
-- On phones it becomes a full-width row of four icons.
+- The active chapter is marked with a copper rule underneath.
+- The bar hides while scrolling down and returns when you scroll up.
+- On phones the numbers give way to small icons, but it stays the same
+  flush, full-width bar.
 
 To change a link, edit the <nav class="dock"> block in index.html and
 the "data-section" values (they must match the section ids).
@@ -127,7 +148,7 @@ OTHER EDITABLE TEXT (index.html)
   closing)
 - Hero text, section titles, the six reason cards, endings
 - Closing line says "See you on our 4th…" — update it next month
-- The intro card says "Three Months" and "for my wifey"
+- The intro card says "Three months, Wifey ko" and "may sulat ako para sa'yo"
 
 FILES
 -----

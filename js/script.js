@@ -7,47 +7,47 @@ const CONFIG = {
   /* ⭐ THE ARCHIVE — drop the files into "assets".
      Each entry tries .jpg, then .png, then .jpeg. */
   photos: [
-    { file: "photo1", caption: "Two halves, one whole heart 💗", hero: true },
-    { file: "photo2", caption: "“My Wifey” drawing ⭐" },
-    { file: "photo3", caption: "Our grumpy little cat 🐱" },
-    { file: "photo4", caption: "Love Ones — Koni ♥ Yana 🤝" },
-    { file: "photo5", caption: "Us in Roblox 🍓🎮" },
-    { file: "photo6", caption: "Half-heart over video call 🤍" },
-    { file: "photo7", caption: "Playtime — just the two of us 🏆" },
-    { file: "photo8", caption: "OOTD check, Roblox edition 🍓" },
-    { file: "photo9", caption: "My light in the dark 🏮" },
-    { file: "photo10", caption: "Close-up of your cute face 🍓" },
-    { file: "photo11", caption: "A walk through the mansion 🏰" },
-    { file: "photo12", caption: "My hero ⚔️" },
-    { file: "photo13", caption: "It was destiny ✨" },
-    { file: "photo14", caption: "Lava run, chain hands 🧗‍♀️🔥" },
-    { file: "photo15", caption: "In the dark, I won't let go 🖤" },
-    { file: "photo16", caption: "Chess at sunset ♟️🌇" },
-    { file: "photo17", caption: "Drawing together over video call 🎨" },
+    { file: "photo1.png", caption: "Two halves, one whole heart 💗", hero: true },
+    { file: "photo2.png", caption: "“My Wifey” drawing ⭐" },
+    { file: "photo3.png", caption: "Our grumpy little cat 🐱" },
+    { file: "photo4.jpg", caption: "Love Ones — Koni ♥ Yana 🤝" },
+    { file: "photo5.png", caption: "Us in Roblox 🍓🎮" },
+    { file: "photo6.png", caption: "Half-heart over video call 🤍" },
+    { file: "photo7.png", caption: "Playtime — just the two of us 🏆" },
+    { file: "photo8.png", caption: "OOTD check, Roblox edition 🍓" },
+    { file: "photo9.png", caption: "My light in the dark 🏮" },
+    { file: "photo10.png", caption: "Close-up of your cute face 🍓" },
+    { file: "photo11.png", caption: "A walk through the mansion 🏰" },
+    { file: "photo12.png", caption: "My hero ⚔️" },
+    { file: "photo13.png", caption: "It was destiny ✨" },
+    { file: "photo14.png", caption: "Lava run, chain hands 🧗‍♀️🔥" },
+    { file: "photo15.png", caption: "In the dark, I won't let go 🖤" },
+    { file: "photo16.png", caption: "Chess at sunset ♟️🌇" },
+    { file: "photo17.png", caption: "Drawing together over video call 🎨" },
     {
-      file: "second13",
+      file: "second13.png",
       caption: "Calls habang nagguguhit — favorite multitasking 🎨☎️",
     },
     {
-      file: "second14",
+      file: "second14.png",
       caption: "Koni & Yana as cats, puso pa ang buntot 🐱💗",
     },
     {
-      file: "second15",
+      file: "second15.jpg",
       caption: "Puzzle pieces: YOU & ME, laging magkakabit 🧩",
     },
     {
-      file: "second16",
+      file: "second16.jpg",
       caption: "Jellyfish drawings natin, pareho pa rin ang vibe 🌊🎨",
     },
-    { file: "second17", caption: "Drawing spider sa call 🎨☎️" },
+    { file: "second17.jpg", caption: "Drawing spider sa call 🎨☎️" },
     {
-      file: "second18",
+      file: "second18.jpg",
       caption: "Mga filter na kalokohan, tawa pa rin tayo 😭✨",
     },
-    { file: "second19", caption: "Screenshot sa call — my girl, always 🌸" },
+    { file: "second19.jpg", caption: "Screenshot sa call — my girl, always 🌸" },
     {
-      file: "second20",
+      file: "second20.jpg",
       caption: "Kahit sa reflection ng screen, ikaw pa rin 🖥️💗",
     },
   ],
@@ -55,144 +55,144 @@ const CONFIG = {
   /* ⭐ MONTH THREE WALL — the newest photos on the wall.
      Point these at your newest files (or add third1, third2…). */
   thirdPhotos: [
-    { file: "third1", caption: "My favorite person in the world 💗" },
+    { file: "third1.png", caption: "My favorite person in the world 💗" },
     {
-      file: "third2",
+      file: "third2.png",
       caption: "Peace sign sabay sa call — kitang-kita ang ngiti natin ✌️💗",
     },
     {
-      file: "third3",
+      file: "third3.png",
       caption: "Tricycle ride sa dilim, kasama pa rin kita 🛺🌙",
     },
     {
-      file: "third4",
+      file: "third4.png",
       caption: "Kahit nakakatakot ang daan, ikaw ang kasama ko 🛺💗",
     },
     {
-      file: "third5",
+      file: "third5.png",
       caption: "Yanna sa tricycle — ganda pa rin kahit madilim 🍓😄",
     },
     {
-      file: "third6",
+      file: "third6.png",
       caption: "Answer the phone! Kahit sa Roblox, tinatawagan kita 📞🍓",
     },
     {
-      file: "third7",
+      file: "third7.png",
       caption: "Nag-explore sa madilim na bahay, ikaw ang ilaw ko 🕯️🍓",
     },
     {
-      file: "third8",
+      file: "third8.png",
       caption: "Holding hands with yanna — hawak kamay sa pink world ✨",
     },
     {
-      file: "third9",
+      file: "third9.png",
       caption: "Blossom world with my love, ayaw ko pang mag-lobby 🌸🐼",
     },
     {
-      file: "third10",
+      file: "third10.png",
       caption: "Start ng obby, pero ikaw pa rin ang finish line 🏁💗",
     },
     {
-      file: "third11",
+      file: "third11.png",
       caption: "Beach Hangout date — kotse at ikaw, kumpleto na 🌊🚗",
     },
     {
-      file: "third12",
+      file: "third12.png",
       caption: "Dalawang kotse, isang puso — road trip sa beach 🚙🌅",
     },
     {
-      file: "third13",
+      file: "third13.png",
       caption: "Sa ilalim ng pulang payong, ikaw pa rin ang saya 🌂💗",
     },
-    { file: "third14", caption: "Sit muna tayo, sabay sa hanging dagat 🪑🌊" },
+    { file: "third14.png", caption: "Sit muna tayo, sabay sa hanging dagat 🪑🌊" },
     {
-      file: "third15",
+      file: "third15.png",
       caption: "Golden hour sa beach, golden ka pa rin sa'kin 🌇💛",
     },
     {
-      file: "third16",
+      file: "third16.png",
       caption: "Star-gazing sa boardwalk, tayo lang dalawa 🌌💫",
     },
     {
-      file: "third17",
+      file: "third17.png",
       caption: "Blue sky, blue sea, pero ikaw ang kulay ng araw ko 💙",
     },
     {
-      file: "third18",
+      file: "third18.png",
       caption: "Likod mo lang, pero alam ko nang ikaw iyon 🌴💗",
     },
-    { file: "third19", caption: "Two halves, one heart — same pa rin tayo 🤍" },
+    { file: "third19.png", caption: "Two halves, one heart — same pa rin tayo 🤍" },
     {
-      file: "third20",
+      file: "third20.png",
       caption: "Whole call, puro ikaw ang nasa screen ko 🖥️💗",
     },
     {
-      file: "third21",
+      file: "third21.png",
       caption: "Japanese dinner date sa Roblox, sakura ang backdrop 🍜🌸",
     },
     {
-      file: "third22",
+      file: "third22.png",
       caption: "Fine dining with my fine girl — sakura date 🌸🥢",
     },
     {
-      file: "third23",
+      file: "third23.png",
       caption: "Heart Arch — strike a pose! Puso pa rin ang pose natin 💗",
     },
     {
-      file: "third24",
+      file: "third24.png",
       caption: "Swing sa ilalim ng sakura, tahimik pero masaya 🌸🌙",
     },
     {
-      file: "third25",
+      file: "third25.png",
       caption: "Buwan at sakura, ikaw ang sentro ng gabi 🌕💗",
     },
     {
-      file: "third26",
+      file: "third26.png",
       caption:
         "Gazebo na pinaligiran ng ilaw, para tayong nasa fairy tale ✨🏮",
     },
     {
-      file: "third27",
+      file: "third27.png",
       caption: "Naka-frame na tayo — paborito kong litrato 📸💗",
     },
     {
-      file: "third28",
+      file: "third28.png",
       caption: "Golden field, cherry blossoms, at ikaw — perfect scene 🌾🌸",
     },
     {
-      file: "third29",
+      file: "third29.png",
       caption: "Nagliliwanag ang damo, pero ikaw pa rin ang pinakamaliwanag ✨",
     },
     {
-      file: "third30",
+      file: "third30.png",
       caption: "Close-up sa ilalim ng sakura, ang ganda mo pa rin 🌸😍",
     },
     {
-      file: "third31",
+      file: "third31.png",
       caption: "Stargaze tayo, pero sa'yo pa rin nakatingin ang mata ko 🌌💗",
     },
     {
-      file: "third32",
+      file: "third32.png",
       caption: "Lotus pond swim, sabay lumulutang sa saya 🪷🌊",
     },
     {
-      file: "third33",
+      file: "third33.png",
       caption: "Heart-shaped sakura tunnel — para sa'yo itong daan 🌸💗",
     },
     {
-      file: "third34",
+      file: "third34.png",
       caption: "Pose naman diyan! Boardwalk date with my girl 🎉🌸",
     },
     {
-      file: "third35",
+      file: "third35.png",
       caption: "Buwan sa harap, ikaw sa tabi — kumpleto ang gabi 🌕💗",
     },
     {
-      file: "third36",
+      file: "third36.png",
       caption: "Kahit tahimik lang, ramdam ko ang yakap mo 🌙",
     },
     {
-      file: "third37",
+      file: "third37.png",
       caption:
         "Follow the trail — kahit sa horror game, ikaw ang kasama ko 🔦🌲",
     },
@@ -453,8 +453,16 @@ function startCounter() {
 const EXTENSIONS = ["jpg", "png", "jpeg"];
 const galleryItems = [];
 
+const HAS_EXT = /\.(jpe?g|png|webp|gif)$/i;
+
+function fileLabel(base) {
+  return HAS_EXT.test(base) ? `assets/${base}` : `assets/${base}.jpg`;
+}
+
 function withFallbacks(img, base, onFail) {
-  const paths = EXTENSIONS.map((e) => `assets/${base}.${e}`);
+  const paths = HAS_EXT.test(base)
+    ? [`assets/${base}`]
+    : EXTENSIONS.map((e) => `assets/${base}.${e}`);
   let i = 0;
 
   img.addEventListener("error", () => {
@@ -482,7 +490,7 @@ const thirdWall = $("#thirdWall");
     <span class="polaroid__wrap">
       <img alt="${p.caption.replace(/"/g, "&quot;")}">
       <span class="polaroid__num">${String(idx + 1).padStart(2, "0")}</span>
-      <span class="polaroid__ph">♥<small>assets/${p.file}.jpg</small></span>
+      <span class="polaroid__ph">♥<small>${fileLabel(p.file)}</small></span>
     </span>
     <span class="polaroid__cap">${p.caption}</span>
   `;
@@ -506,7 +514,7 @@ CONFIG.photos.forEach((p, idx) => {
     <span class="frame__wrap">
       <img alt="${p.caption.replace(/"/g, "&quot;")}">
       <span class="frame__num">${String(idx + 1).padStart(2, "0")}</span>
-      <span class="frame__ph">♥<small>assets/${p.file}.jpg</small></span>
+      <span class="frame__ph">♥<small>${fileLabel(p.file)}</small></span>
     </span>
     <span class="frame__cap">${p.caption}</span>
   `;
@@ -520,7 +528,7 @@ CONFIG.photos.forEach((p, idx) => {
 
 /* ---- Featured polaroid ---- */
 const featuredImg = $(".poster__frame img");
-if (featuredImg) withFallbacks(featuredImg, "third19");
+if (featuredImg) withFallbacks(featuredImg, "third19.png");
 
 /* ============================================================
    6. ARCHIVE ARROWS

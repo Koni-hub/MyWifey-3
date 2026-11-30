@@ -11,7 +11,7 @@
       name="description"
       content="A golden-hour scrapbook for my wifey on our 3rd monthsary — three months of us, and still choosing you."
     />
-    <meta name="theme-color" content="#0c1020" />
+    <meta name="theme-color" content="#f2c07c" />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232c1a33'/%3E%3Ccircle cx='50' cy='52' r='24' fill='%23f2b96b'/%3E%3Ctext x='50' y='72' font-size='46' text-anchor='middle' fill='%232c1a33'%3E%E2%99%A5%3C/text%3E%3C/svg%3E"
@@ -34,27 +34,55 @@
       <span id="progressBar"></span>
     </div>
 
-    <!-- ============ INTRO ENVELOPE ============ -->
+    <!-- scalable heart shape (objectBoundingBox = fits any photo) -->
+    <svg
+      width="0"
+      height="0"
+      aria-hidden="true"
+      focusable="false"
+      style="position: absolute"
+    >
+      <defs>
+        <clipPath id="heartClip" clipPathUnits="objectBoundingBox">
+          <path
+            d="M0.5,0.95238 C0.14286,0.69048 0.02381,0.47619 0.02381,0.28571 C0.02381,0.13095 0.14286,0.03571 0.27381,0.03571 C0.36905,0.03571 0.45238,0.09048 0.5,0.17143 C0.54762,0.09048 0.63095,0.03571 0.72619,0.03571 C0.85714,0.03571 0.97619,0.13095 0.97619,0.28571 C0.97619,0.47619 0.85714,0.69048 0.5,0.95238 Z"
+          />
+        </clipPath>
+      </defs>
+    </svg>
+
+    <!-- ============ INTRO — GOLDEN HOUR ============ -->
     <section class="intro" id="intro">
+      <svg
+        class="intro__hills"
+        viewBox="0 0 1440 300"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          class="hill hill--far"
+          d="M0,150 C120,120 220,178 340,168 C470,158 560,96 700,104 C840,112 940,182 1080,176 C1220,170 1330,124 1440,138 L1440,300 L0,300 Z"
+        />
+        <path
+          class="hill hill--near"
+          d="M0,214 C150,182 280,246 440,226 C600,206 700,150 860,164 C1020,178 1140,244 1290,234 C1360,230 1400,214 1440,206 L1440,300 L0,300 Z"
+        />
+      </svg>
+
       <div class="intro__inner">
         <div
-          class="envelope"
+          class="intro__sun"
           id="filmReel"
           role="button"
           tabindex="0"
           aria-label="Open the letter"
         >
-          <div class="envelope__letter">
-            <span class="envelope__script">for my wifey</span>
-            <b>Three Months</b>
-            <span class="envelope__rule"></span>
-            <small>K &nbsp;♥&nbsp; Y</small>
-          </div>
-          <div class="envelope__front" aria-hidden="true"></div>
-          <div class="envelope__flap" aria-hidden="true"></div>
-          <div class="envelope__seal" aria-hidden="true">♥</div>
+          <span class="intro__sun-core" aria-hidden="true"></span>
         </div>
-        <p class="intro__hint">May sulat ako para sa'yo…</p>
+        <h1 class="intro__hint">
+          <span class="intro__hint-line">Three months, Wifey ko</span>
+          <span class="intro__hint-sub">may sulat ako para sa'yo…</span>
+        </h1>
         <button class="btn btn--sun intro__btn" id="openBtn" type="button">
           <span>Open it, Wifey Ko</span>
           <svg
@@ -167,41 +195,12 @@
         </div>
         <a
           class="scroll-hint"
-          href="#numbers"
+          href="#memories"
           aria-label="Scroll to the next section"
         >
           <span class="scroll-hint__line"></span>
           <span>scroll</span>
         </a>
-      </section>
-
-      <!-- ============ NUMBERS ============ -->
-      <section class="section numbers" id="numbers">
-        <div class="section__head reveal">
-          <p class="eyebrow eyebrow--center">The time between</p>
-          <h2 class="display">Every second, <em>kept.</em></h2>
-        </div>
-
-        <div class="numbers__grid reveal">
-          <div class="stat">
-            <span class="stat__num" data-unit="days">0</span>
-            <span class="stat__label">days</span>
-          </div>
-          <div class="stat">
-            <span class="stat__num" data-unit="hours">0</span>
-            <span class="stat__label">hours</span>
-          </div>
-          <div class="stat">
-            <span class="stat__num" data-unit="minutes">0</span>
-            <span class="stat__label">minutes</span>
-          </div>
-          <div class="stat">
-            <span class="stat__num" data-unit="seconds">0</span>
-            <span class="stat__label">seconds</span>
-          </div>
-        </div>
-
-        <p class="numbers__since reveal">since 5 September 2026 · 11:34 PM</p>
       </section>
 
       <!-- ============ FEATURED PHOTO ============ -->
@@ -243,6 +242,35 @@
         </div>
       </section>
 
+      <!-- ============ NUMBERS ============ -->
+      <section class="section numbers" id="numbers">
+        <div class="section__head reveal">
+          <p class="eyebrow">The time between</p>
+          <h2 class="display">Every second, <em>kept.</em></h2>
+        </div>
+
+        <div class="numbers__grid reveal">
+          <div class="stat">
+            <span class="stat__num" data-unit="days">0</span>
+            <span class="stat__label">days</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="hours">0</span>
+            <span class="stat__label">hours</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="minutes">0</span>
+            <span class="stat__label">minutes</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-unit="seconds">0</span>
+            <span class="stat__label">seconds</span>
+          </div>
+        </div>
+
+        <p class="numbers__since reveal">since 5 September 2026 · 11:34 PM</p>
+      </section>
+
       <!-- ============ MONTH THREE WALL ============ -->
       <section class="section gallery" id="third">
         <div class="section__head reveal">
@@ -262,49 +290,7 @@
           <div>
             <p class="eyebrow">The archive</p>
             <h2 class="display">Every frame <em>we've kept.</em></h2>
-            <p class="section__sub">drag or scroll sideways</p>
-          </div>
-          <div class="arrows">
-            <button
-              class="arrow"
-              id="archivePrev"
-              type="button"
-              aria-label="Previous photos"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                aria-hidden="true"
-              >
-                <path
-                  d="M15 6l-6 6 6 6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </button>
-            <button
-              class="arrow"
-              id="archiveNext"
-              type="button"
-              aria-label="Next photos"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.6"
-                aria-hidden="true"
-              >
-                <path
-                  d="M9 6l6 6-6 6"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </button>
+            <p class="section__sub">the whole roll, laid out in the light</p>
           </div>
         </div>
 
@@ -396,7 +382,7 @@
           <span class="letter__tape" aria-hidden="true"></span>
           <div class="letter__top">
             <p class="letter__date">Happy 3rd Monthsary</p>
-            <div class="letter__seal" aria-hidden="true">K<span>♥</span>Y</div>
+            <span class="brand__mono" aria-hidden="true">K<i>♥</i>Y</span>
           </div>
 
           <p class="letter__greeting">Wifey ko! 💗</p>
@@ -651,6 +637,7 @@
     <!-- ============ FLOATING DOCK NAV ============ -->
     <nav class="dock" id="nav" aria-label="Sections">
       <a class="dock__link" href="#top" data-section="top">
+        <span class="dock__num" aria-hidden="true">01</span>
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -664,6 +651,7 @@
         <span>Home</span>
       </a>
       <a class="dock__link" href="#memories" data-section="memories">
+        <span class="dock__num" aria-hidden="true">02</span>
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -679,6 +667,7 @@
         <span>Story</span>
       </a>
       <a class="dock__link" href="#third" data-section="third">
+        <span class="dock__num" aria-hidden="true">03</span>
         <svg
           viewBox="0 0 24 24"
           fill="none"
@@ -694,6 +683,7 @@
         <span>Frames</span>
       </a>
       <a class="dock__link" href="#letter" data-section="letter">
+        <span class="dock__num" aria-hidden="true">04</span>
         <svg
           viewBox="0 0 24 24"
           fill="none"
