@@ -7,7 +7,11 @@ const CONFIG = {
   /* ⭐ THE ARCHIVE — drop the files into "assets".
      Each entry tries .jpg, then .png, then .jpeg. */
   photos: [
-    { file: "photo1.png", caption: "Two halves, one whole heart 💗", hero: true },
+    {
+      file: "photo1.png",
+      caption: "Two halves, one whole heart 💗",
+      hero: true,
+    },
     { file: "photo2.png", caption: "“My Wifey” drawing ⭐" },
     { file: "photo3.png", caption: "Our grumpy little cat 🐱" },
     { file: "photo4.jpg", caption: "Love Ones — Koni ♥ Yana 🤝" },
@@ -45,7 +49,10 @@ const CONFIG = {
       file: "second18.jpg",
       caption: "Mga filter na kalokohan, tawa pa rin tayo 😭✨",
     },
-    { file: "second19.jpg", caption: "Screenshot sa call — my girl, always 🌸" },
+    {
+      file: "second19.jpg",
+      caption: "Screenshot sa call — my girl, always 🌸",
+    },
     {
       file: "second20.jpg",
       caption: "Kahit sa reflection ng screen, ikaw pa rin 🖥️💗",
@@ -104,7 +111,10 @@ const CONFIG = {
       file: "third13.png",
       caption: "Sa ilalim ng pulang payong, ikaw pa rin ang saya 🌂💗",
     },
-    { file: "third14.png", caption: "Sit muna tayo, sabay sa hanging dagat 🪑🌊" },
+    {
+      file: "third14.png",
+      caption: "Sit muna tayo, sabay sa hanging dagat 🪑🌊",
+    },
     {
       file: "third15.png",
       caption: "Golden hour sa beach, golden ka pa rin sa'kin 🌇💛",
@@ -121,7 +131,10 @@ const CONFIG = {
       file: "third18.png",
       caption: "Likod mo lang, pero alam ko nang ikaw iyon 🌴💗",
     },
-    { file: "third19.png", caption: "Two halves, one heart — same pa rin tayo 🤍" },
+    {
+      file: "third19.png",
+      caption: "Two halves, one heart — same pa rin tayo 🤍",
+    },
     {
       file: "third20.png",
       caption: "Whole call, puro ikaw ang nasa screen ko 🖥️💗",
@@ -195,6 +208,16 @@ const CONFIG = {
       file: "third37.png",
       caption:
         "Follow the trail — kahit sa horror game, ikaw ang kasama ko 🔦🌲",
+    },
+    {
+      file: "third38.png",
+      caption:
+        "1000hours sa discord, pero ikaw pa rin ang pinaka-special sa'kin 💗",
+    },
+    {
+      file: "third39.png",
+      caption:
+        "Scooter ride sa roblox — kahit virtual, ramdam ko ang saya 🛴💗",
     },
   ],
 
