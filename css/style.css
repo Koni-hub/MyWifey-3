@@ -583,7 +583,9 @@ button {
 
 .intro__date {
   bottom: calc(clamp(20px, 3.4vw, 34px) + env(safe-area-inset-bottom, 0px));
-  color: rgba(51, 29, 42, 0.6);
+  /* it sits on the dark hill silhouette now, not on the pale sky */
+  color: rgba(255, 238, 212, 0.72);
+  text-shadow: 0 1px 14px rgba(32, 16, 32, 0.55);
 }
 
 .intro__hills {
@@ -3468,4 +3470,597 @@ body.is-playing .cassette__bars i {
     width: 15px;
     height: 15px;
   }
+}
+/* ============================================================
+   INTRO — a real sun in real golden-hour air
+   Photographic instead of illustrative: a white-hot disc with
+   atmospheric softness, bloom that spills into the sky, low
+   sun rays, a little lens flare, and a hazy horizon.
+   ============================================================ */
+
+.intro {
+  background:
+    /* the air the sun is lighting */
+    radial-gradient(
+      720px 580px at 50% 40%,
+      rgba(255, 231, 178, 0.5),
+      rgba(255, 197, 120, 0.18) 46%,
+      transparent 72%
+    ),
+    /* plum top */
+    radial-gradient(900px 620px at 84% 2%, rgba(92, 41, 72, 0.62), transparent 62%),
+    radial-gradient(820px 560px at 4% 10%, rgba(214, 126, 116, 0.28), transparent 60%),
+    /* warm haze rising off the ground */
+    radial-gradient(
+      1100px 640px at 50% 104%,
+      rgba(255, 236, 196, 0.9),
+      rgba(255, 206, 142, 0.38) 44%,
+      transparent 72%
+    ),
+    linear-gradient(
+      180deg,
+      #241227 0%,
+      #4a2140 15%,
+      #7d3745 32%,
+      #b95c3d 50%,
+      #e2904b 68%,
+      #ffc98a 84%,
+      #ffe6c2 100%
+    );
+}
+
+/* the design-y diagonal stripes were reading as banding in the sky */
+.intro::after {
+  background-image: repeating-linear-gradient(
+    100deg,
+    rgba(255, 236, 186, 0.028) 0 2px,
+    transparent 2px 22px
+  );
+}
+
+/* haze that sits in front of everything, like looking through warm air */
+.intro::before {
+  background:
+    radial-gradient(
+      120% 62% at 50% 112%,
+      rgba(255, 245, 214, 0.72),
+      transparent 60%
+    ),
+    radial-gradient(70% 40% at 50% 46%, rgba(255, 226, 170, 0.16), transparent 74%),
+    radial-gradient(62% 36% at 50% 0%, rgba(40, 22, 46, 0.42), transparent 72%);
+}
+
+/* ---- the sun ---- */
+
+.intro__sun {
+  isolation: isolate;
+}
+
+/* soft rings of light around the disc, not drawn circles */
+.intro__sun::before {
+  inset: -30%;
+  border: 0;
+  background: radial-gradient(
+    circle,
+    rgba(255, 244, 212, 0.55),
+    rgba(255, 209, 142, 0.24) 44%,
+    transparent 70%
+  );
+  filter: blur(14px);
+  animation: sunbreathe 9s ease-in-out infinite;
+}
+
+.intro__sun::after {
+  inset: -78%;
+  border: 0;
+  background: radial-gradient(circle, rgba(255, 228, 178, 0.3), transparent 62%);
+  filter: blur(34px);
+  animation: sunbreathe 13s ease-in-out -5s infinite;
+}
+
+/* the disc: white-hot middle, warm limb, misty edge */
+.intro__sun-core {
+  position: relative;
+  background: radial-gradient(
+    circle at 50% 50%,
+    #ffffff 0 30%,
+    #fffdf2 48%,
+    #fff3d2 64%,
+    #ffe2ab 78%,
+    #ffcd86 90%,
+    #f9b571 100%
+  );
+  box-shadow: none;
+  filter: blur(2.2px);
+  animation: sunbreathe 9s ease-in-out infinite;
+}
+
+/* limb darkening + the warm fringe a low sun gets through haze */
+.intro__sun-core::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 50% 50%,
+    transparent 58%,
+    rgba(255, 236, 196, 0.22) 80%,
+    rgba(250, 184, 116, 0.34) 94%,
+    rgba(244, 168, 100, 0.28) 100%
+  );
+}
+
+/* bloom that bleeds past the disc into the sky */
+.intro__sun-glow {
+  position: absolute;
+  inset: -150%;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(
+    circle,
+    rgba(255, 251, 236, 0.92) 0 10%,
+    rgba(255, 231, 178, 0.6) 22%,
+    rgba(255, 199, 126, 0.3) 38%,
+    rgba(255, 173, 98, 0.13) 55%,
+    transparent 72%
+  );
+  filter: blur(15px);
+  mix-blend-mode: screen;
+  animation: sunbreathe 8s ease-in-out infinite;
+}
+
+/* light shafts fanning out through the haze */
+.intro__rays {
+  position: absolute;
+  inset: -115%;
+  border-radius: 50%;
+  pointer-events: none;
+  background: repeating-conic-gradient(
+    from 0deg,
+    rgba(255, 240, 202, 0.11) 0deg 1deg,
+    transparent 1deg 7.5deg
+  );
+  -webkit-mask-image: radial-gradient(
+    circle,
+    transparent 22%,
+    #000 40%,
+    rgba(0, 0, 0, 0.55) 56%,
+    transparent 74%
+  );
+  mask-image: radial-gradient(
+    circle,
+    transparent 22%,
+    #000 40%,
+    rgba(0, 0, 0, 0.55) 56%,
+    transparent 74%
+  );
+  filter: blur(6px);
+  mix-blend-mode: screen;
+  animation: rayspin 140s linear infinite;
+}
+
+/* hills as silhouettes against the haze */
+.intro__hills {
+  opacity: 0.9;
+  filter: blur(0.3px);
+}
+
+.intro__hills .hill--far {
+  fill: rgba(88, 46, 62, 0.42);
+  filter: blur(2.5px);
+}
+
+.intro__hills .hill--near {
+  fill: rgba(46, 25, 44, 0.72);
+}
+
+@keyframes sunbreathe {
+  0%,
+  100% {
+    opacity: 0.9;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes rayspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro__rays,
+  .intro__sun::before,
+  .intro__sun::after,
+  .intro__sun-core,
+  .intro__sun-glow {
+    animation: none;
+  }
+}
+/* ============================================================
+   FEATURED FRAME — the heart is the container, the photos are
+   a print mounted inside it. The old version clipped the photo
+   itself into a heart, so its black letterbox bands showed in
+   the lobes; now the heart is a card and the print is cropped
+   to the photo band only.
+   ============================================================ */
+.feature {
+  max-width: calc(var(--page) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  padding-block: var(--section-gap);
+}
+
+.feature__grid {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(36px, 5vw, 84px);
+  align-items: center;
+}
+
+.poster {
+  order: 1;
+  justify-self: center;
+  width: min(100%, 500px);
+  max-width: none;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transform: none;
+  /* the shadow has to live outside the clip, or clip-path cuts it off */
+  filter: drop-shadow(0 26px 34px rgba(110, 52, 24, 0.3))
+    drop-shadow(0 0 1px rgba(146, 86, 42, 0.4));
+}
+
+.poster__frame {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 1 / 1;
+  margin: 0;
+  border-radius: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      76% 48% at 50% 38%,
+      rgba(255, 253, 246, 0.95) 0%,
+      rgba(255, 248, 232, 0.7) 46%,
+      transparent 74%
+    ),
+    radial-gradient(
+      120% 96% at 50% 24%,
+      #f9e9cd 0%,
+      #f6deb8 30%,
+      #efcb9c 60%,
+      #e7bc85 86%,
+      #e0af76 100%
+    );
+  -webkit-clip-path: url(#heartClip);
+  clip-path: url(#heartClip);
+}
+
+/* a fine warm edge inside the heart, like a cut mat */
+.poster__frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    116% 90% at 50% 30%,
+    transparent 52%,
+    rgba(188, 112, 52, 0.16) 88%,
+    rgba(176, 98, 44, 0.34) 100%
+  );
+}
+
+.poster__kicker {
+  position: absolute;
+  top: 26%;
+  left: 12%;
+  right: 12%;
+  z-index: 2;
+  text-align: center;
+  font-size: 0.52rem;
+  font-weight: 700;
+  letter-spacing: 0.26em;
+  text-transform: uppercase;
+  color: rgba(126, 74, 46, 0.62);
+}
+
+/* the print: only the photo band of the composite, no letterbox */
+.poster__print {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 33%;
+  z-index: 1;
+  aspect-ratio: 1920 / 532;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--paper-2);
+  box-shadow:
+    0 16px 30px -16px rgba(116, 58, 28, 0.45),
+    0 0 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.poster__print img {
+  position: absolute;
+  left: 0;
+  top: -50.4%;
+  width: 100%;
+  height: auto;
+  object-fit: initial;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.7s ease;
+}
+
+.poster__print img.is-loaded {
+  opacity: 1;
+}
+
+.poster:hover .poster__print img.is-loaded {
+  transform: none;
+}
+
+.poster figcaption {
+  position: absolute;
+  left: 50%;
+  top: 62%;
+  bottom: auto;
+  width: 64%;
+  transform: translateX(-50%);
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 900px) {
+  .feature__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(26px, 5vw, 40px);
+  }
+
+  .poster {
+    order: 1;
+    width: min(100%, 460px);
+    margin-inline: auto;
+  }
+
+  .poster__kicker {
+    top: 26.5%;
+    font-size: 0.5rem;
+  }
+
+  .poster figcaption {
+    top: 63%;
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .poster {
+    width: 100%;
+  }
+
+  .poster__print {
+    left: 9%;
+    right: 9%;
+    top: 32%;
+  }
+
+  .poster__kicker {
+    top: 27%;
+    font-size: 0.46rem;
+    letter-spacing: 0.18em;
+  }
+
+  .poster figcaption {
+    top: 64%;
+    width: 70%;
+    font-size: 0.78rem;
+  }
+}
+
+/* ============================================================
+   HERO — sit on the same content line as every other chapter,
+   and keep the picture stack inside the page frame
+   ============================================================ */
+@media (min-width: 901px) {
+  .hero {
+    --content: calc(max(0px, (100% - (var(--page) + var(--gutter) * 2)) / 2) + var(--gutter));
+    --copy: clamp(360px, 40vw, 600px);
+    --art: clamp(280px, 26vw, 430px);
+    --hero-gap: clamp(32px, 4vw, 72px);
+    padding: clamp(96px, 12vh, 132px) var(--content);
+  }
+
+  .hero__title {
+    width: var(--copy);
+    max-width: var(--copy);
+  }
+
+  .float-card--2 {
+    left: auto;
+    right: var(--content);
+    width: var(--art);
+    top: 50%;
+    transform: translateY(-50%) rotate(1.6deg);
+  }
+
+  .float-card--1 {
+    left: auto;
+    right: calc(var(--content) + var(--art) - clamp(56px, 5vw, 92px));
+    top: auto;
+    bottom: clamp(96px, 13%, 150px);
+    width: clamp(124px, 9.6vw, 166px);
+  }
+
+  .float-card--4 {
+    left: auto;
+    right: calc(var(--content) - clamp(18px, 2vw, 34px));
+    top: auto;
+    bottom: clamp(74px, 9%, 118px);
+    width: clamp(112px, 9vw, 152px);
+  }
+
+  .scroll-hint {
+    left: var(--content);
+  }
+}
+
+/* the fine line along the heart's edge, drawn with the same path
+   the clip uses so the card reads as a cut card, not a smudge */
+.poster__edge {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  pointer-events: none;
+  color: rgba(150, 88, 42, 0.42);
+}
+
+/* small initials in the heart's tip, so the point isn't dead space */
+.poster__initial {
+  position: absolute;
+  left: 50%;
+  top: 75%;
+  transform: translateX(-50%);
+  z-index: 2;
+  font-size: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.34em;
+  text-indent: 0.34em;
+  text-transform: uppercase;
+  color: rgba(150, 88, 42, 0.55);
+  white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  .poster__initial {
+    top: 76%;
+    font-size: 0.46rem;
+    letter-spacing: 0.28em;
+  }
+}
+
+/* hover used to draw the old poster card's rectangle behind the
+   heart — the heart is the card now, so hovering must not paint
+   any box, only nothing at all */
+.poster:hover,
+.poster:focus-within {
+  transform: none;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+
+/* ============================================================
+   LAYOUT — editorial chapter heads
+   Every chapter opens the same way: a rule, the chapter name in
+   small caps, the title on the left, the caption on the right
+   sitting on the same baseline. One system, six chapters.
+   ============================================================ */
+@media (min-width: 1000px) {
+  .section__head {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 30ch);
+    align-items: end;
+    column-gap: clamp(40px, 6vw, 96px);
+    max-width: none;
+    margin-inline: 0;
+    text-align: left;
+  }
+
+  .section__head > * {
+    grid-column: 1;
+  }
+
+  .section__head .display {
+    max-width: 22ch;
+  }
+
+  .section__head .section__sub {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: end;
+    margin: 0 0 6px;
+    max-width: 30ch;
+    text-align: right;
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* the dusk band and the archive head land on the same content line */
+  .numbers > * {
+    max-width: calc(var(--page) + var(--gutter) * 2);
+    margin-inline: auto;
+  }
+
+  .numbers .section__head,
+  .numbers__grid,
+  .numbers__since {
+    padding-inline: var(--gutter);
+  }
+
+
+}
+
+@media (max-width: 999px) {
+  .section__head .section__sub {
+    margin-top: 12px;
+  }
+}
+
+/* the archive band is full-bleed, so its head needs the page frame
+   on its own to land on the same line as every other chapter */
+.archive .section__head {
+  max-width: calc(var(--page) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+/* the archive keeps an inner gutter for its strip, so its head must
+   not add a second one — it just follows the section's content box */
+.archive .section__head {
+  max-width: none;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+
+/* the two chapters in the narrow reading column keep the title and
+   caption stacked: a split head would squeeze both of them */
+@media (min-width: 1000px) {
+  .reasons-section .section__head,
+  .letters .section__head {
+    display: block;
+  }
+
+  .reasons-section .section__head .section__sub,
+  .letters .section__head .section__sub {
+    max-width: 46ch;
+    margin: 14px 0 0;
+    text-align: left;
+  }
+}
+
+/* heads follow their section's content box at every width, instead of
+   a fixed 760px column that drifts off the grid on tablets */
+.section__head {
+  max-width: none;
+  margin-inline: 0;
+}
+
+/* the dusk band's contents keep the page gutter at every width, so the
+   stats line up with the chapter head above them */
+.numbers .section__head,
+.numbers__grid,
+.numbers__since {
+  padding-inline: var(--gutter);
 }

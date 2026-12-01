@@ -77,6 +77,8 @@
           tabindex="0"
           aria-label="Open the letter"
         >
+          <span class="intro__rays" aria-hidden="true"></span>
+          <span class="intro__sun-glow" aria-hidden="true"></span>
           <span class="intro__sun-core" aria-hidden="true"></span>
         </div>
         <h1 class="intro__hint">
@@ -217,27 +219,36 @@
             <p class="feature__note">— the frame I keep coming back to</p>
           </div>
 
-          <figure class="poster tilt reveal">
-            <span
-              class="poster__tape poster__tape--l"
-              aria-hidden="true"
-            ></span>
-            <span
-              class="poster__tape poster__tape--r"
-              aria-hidden="true"
-            ></span>
+          <figure class="poster reveal">
             <div class="poster__frame">
-              <img
-                src="assets/third19.png"
-                data-fallbacks="assets/third19.png,assets/third19.jpeg,assets/third19.jpg"
-                alt="Our photo together"
-              />
-              <div class="poster__ph">
-                <span>♥</span><small>Add assets/third19.png</small>
+              <span class="poster__kicker">Our favorite frame · Nº 03</span>
+              <div class="poster__print">
+                <img
+                  src="assets/third19.png"
+                  data-fallbacks="assets/third19.png,assets/third19.jpeg,assets/third19.jpg"
+                  alt="Our photo together"
+                />
+                <div class="poster__ph">
+                  <span>♥</span><small>Add assets/third19.png</small>
+                </div>
               </div>
+              <figcaption>month three · just us</figcaption>
+              <span class="poster__initial" aria-hidden="true">K ♥ Y</span>
+              <svg
+                class="poster__edge"
+                viewBox="0 0 1 1"
+                preserveAspectRatio="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M0.5,0.95238 C0.14286,0.69048 0.02381,0.47619 0.02381,0.28571 C0.02381,0.13095 0.14286,0.03571 0.27381,0.03571 C0.36905,0.03571 0.45238,0.09048 0.5,0.17143 C0.54762,0.09048 0.63095,0.03571 0.72619,0.03571 C0.85714,0.03571 0.97619,0.13095 0.97619,0.28571 C0.97619,0.47619 0.85714,0.69048 0.5,0.95238 Z"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
             </div>
-            <figcaption>month three · just us</figcaption>
-            <span class="poster__doodle" aria-hidden="true">♡</span>
           </figure>
         </div>
       </section>
@@ -286,12 +297,10 @@
 
       <!-- ============ ARCHIVE ============ -->
       <section class="section archive" id="archive">
-        <div class="section__head section__head--row reveal">
-          <div>
-            <p class="eyebrow">The archive</p>
-            <h2 class="display">Every frame <em>we've kept.</em></h2>
-            <p class="section__sub">the whole roll, laid out in the light</p>
-          </div>
+        <div class="section__head reveal">
+          <p class="eyebrow">The archive</p>
+          <h2 class="display">Every frame <em>we've kept.</em></h2>
+          <p class="section__sub">the whole roll, laid out in the light</p>
         </div>
 
         <div class="filmstrip" id="galleryGrid">
